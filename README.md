@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Bosch Employee | Campinas / SP - Brazil | 18 Years Old | +5 Projects - 2 in Cloud
+  Bosch Employee | Campinas / SP - Brazil | 18 Years Old | +5 Projects - 3 in Cloud
 </p>
 
 <details>  
