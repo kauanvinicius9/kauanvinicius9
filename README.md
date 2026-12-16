@@ -9,14 +9,7 @@
   Bosch Employee | Campinas / SP - Brazil | 18 Years Old | +5 Projects - 3 in Cloud
 </p>
 
-<details>  
-  <summary align="center">
-      <samp>
-        <b style="font-size: 15pt;" title="Click for more information">About</b>
-      </samp>
-  </summary>
-
-  ---
+---
 
 Professional who works at the intersection of **technology** and **creativity**. Today I work at **Bosch**, where I apply my knowledge in engineering, **design** and **software development**.
 
@@ -41,36 +34,3 @@ Today, I **focus** on delivering complete tasks, and doing so `100%` professiona
 </div>
 
 <br>
-<br>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html" height="65" alt="html5 logo" title="HTML" />
-  <img src="https://skillicons.dev/icons?i=css" height="65" alt="css logo" title="CSS" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="65" alt="tailwindcss logo" title="TailwindCSS" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="65" alt="bootstrap logo" title="Bootstrap" />
-  <img src="https://skillicons.dev/icons?i=react" height="65" alt="react logo" title="React" />
-  <img src="https://skillicons.dev/icons?i=docker" height="65" alt="docker logo" title="Docker" />
-  <img src="https://skillicons.dev/icons?i=ts" height="65" alt="typescript logo" title="TypeScript" />
-  <img src="https://skillicons.dev/icons?i=angular" height="65" alt="angularjs logo" title="Angular" />
-  <img src="https://skillicons.dev/icons?i=spring" height="65" alt="spring logo" title="Spring-Boot" /><br>
-  <img src="https://skillicons.dev/icons?i=nextjs" height="65" alt="nextjs logo" title="Next" />
-  <img src="https://skillicons.dev/icons?i=vue" height="65" alt="vuejs logo" title="Vue" />
-  <img src="https://skillicons.dev/icons?i=nuxtjs" height="65" alt="nuxtjs logo" title="Nuxt" />
-  <img src="https://skillicons.dev/icons?i=sass" height="65" alt="sass logo" title="SCSS/SASS" />
-  <img src="https://skillicons.dev/icons?i=js" height="65" alt="javascript logo" title="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=py" height="65" alt="python logo" title="Python" />
-  <img src="https://skillicons.dev/icons?i=django" height="65" alt="django logo" title="Django" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="65" alt="fastapi logo" title="FastAPI" /><br>
-  <img src="https://skillicons.dev/icons?i=java" height="65" alt="java logo" title="Java" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="65" alt="mysql logo" title="MySQL" />
-  <img src="https://skillicons.dev/icons?i=postman" height="65" alt="postman logo" title="Postman" />
-  <img src="https://skillicons.dev/icons?i=figma" height="65" alt="figma logo" title="Figma" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="65" alt="postgresql logo" title="PostgreSQL" />
-</div>
-
-<br>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8b0000&height=180&section=footer&animation=twinkling" width="100%" alt="Footer"/>
-</p>
-</details>
